@@ -1,41 +1,37 @@
-# Football Talent | پلتفرم استعداد و نقل‌وانتقال فوتبال
+# Football Talent | Football Talent Discovery and Transfer Platform
 
-نمونه‌کار یک وب‌اپلیکیشن فارسی برای ساخت و نمایش پروفایل استعدادهای فوتبال و فوتسال، ارزیابی کارشناسی و ایجاد ارتباط حرفه‌ای میان ورزشکاران، باشگاه‌ها و کارشناسان. این مخزن برای معرفی دامنهٔ محصول و خروجی بصری آن تهیه شده است؛ سورس خصوصی پروژه منتشر نشده است.
+A Persian web application for football and futsal talent profiles, expert evaluation, and professional connections among athletes, clubs, and experts. This repository presents the product scope and a selected visual; the private source code is not published.
 
-## تصاویر محصول
+## Product visual
 
-### صفحهٔ اصلی وب
+### Public website home
 
-![پیش‌نمایش صفحهٔ اصلی Football Talent](screenshots/website-home-desktop.png)
+![Football Talent website home preview](screenshots/website-home-desktop.png)
 
-### دمو تعاملی سه‌بعدی ضربه به توپ
+The screenshot is a crop of the public homepage, captured without signing in and with JavaScript disabled. It contains no account or user data.
 
-![پیش‌نمایش دمو سه‌بعدی ضربه به توپ](screenshots/kickoff-3d-demo.png)
+## Product scope
 
-تصویر صفحهٔ اصلی از نسخهٔ عمومی وب، بدون ورود به حساب و با اجرای JavaScript غیرفعال گرفته شده است. دمو سه‌بعدی از فایل‌های ایستای موجود در workspace به‌صورت محلی اجرا شد و به API، پایگاه‌داده یا سرویس خارجی وصل نبود.
+- Sports profiles and role-based journeys for talent, clubs, and experts.
+- Evaluation, profile review, talent discovery, and support workflows.
+- Search, advertisements, subscriptions, and orders around the core discovery experience.
+- A Persian-language web experience.
 
-## دامنهٔ محصول
+## Technology
 
-- ساخت و نمایش پروفایل‌های ورزشی و مسیرهای نقش‌محور برای استعدادها، باشگاه‌ها و کارشناسان.
-- جریان‌های ارزیابی، بررسی پروفایل، معرفی استعداد و پشتیبانی.
-- بخش‌های جست‌وجو، آگهی، اشتراک و سفارش در کنار تجربهٔ اصلی کشف استعداد.
-- تجربهٔ وب فارسی و یک دمو سه‌بعدی فوتبال.
+Based on the project structure: Python and Django for the backend, PostgreSQL and Redis in the test environment, and JavaScript with HTML/CSS for the web interface.
 
-## فناوری‌ها
+## Reported test results
 
-بر اساس ساختار پروژه: Python و Django برای backend، PostgreSQL و Redis در محیط آزمون، JavaScript و HTML/CSS برای رابط وب، و Three.js برای دمو سه‌بعدی.
+The local test report dated 2026-07-13 records:
 
-## نتایج آزمون ثبت‌شده
+- Django tests: 90/90 passed.
+- Manual end-to-end scenarios: 77/77 passed.
+- A 30-minute stable run with 100 concurrent clients recorded p95 latency of 959.95 ms and passed its defined threshold for that test profile.
+- A separate unpaced saturation run did not meet its latency threshold and encountered a health-check timeout. These figures are not a production capacity guarantee or an unlimited-load claim.
 
-گزارش محلی آزمون مورخ 2026-07-13 این نتایج را ثبت کرده است:
+The underlying reports and raw test artifacts are intentionally omitted; the figures above summarize results recorded in the workspace.
 
-- آزمون‌های Django: ۹۰ از ۹۰ موفق.
-- سناریوهای دستی E2E: ۷۷ از ۷۷ موفق.
-- اجرای پایدار ۳۰ دقیقه‌ای با ۱۰۰ کاربر هم‌زمان: p95 برابر ۹۵۹٫۹۵ میلی‌ثانیه و عبور از آستانهٔ تعریف‌شده در همان پروفایل آزمون.
-- آزمون جداگانهٔ اشباع با ارسال بدون فاصله، آستانهٔ latency را پاس نکرد و health check timeout داشت؛ بنابراین این اعداد تضمین ظرفیت production یا تحمل بار نامحدود نیستند.
+## Release scope
 
-گزارش‌ها و فایل خام آزمون عمداً در این مخزن نیستند؛ اعداد بالا فقط خلاصهٔ نتایج ثبت‌شده در workspace هستند.
-
-## محدودهٔ انتشار
-
-این مخزن فقط شامل معرفی پروژه و دو تصویر رابط است. کد، قراردادها، اسناد داخلی، گزارش کامل، داده‌ها، پروفایل‌ها، مدارک کاربران، اطلاعات ورود، تنظیمات، نشانی سرویس‌ها، فایل‌های استقرار، فاکتورها و قراردادها منتشر نشده‌اند. برای سورس اختصاصی مجوز بازتوزیع صادر نشده است.
+This repository contains only project descriptions and one interface image. It excludes source code, contracts, internal documents, full reports, data, user profiles, identity documents, credentials, environment configuration, service endpoints, deployment files, invoices, and contracts. No redistribution license is granted for the proprietary source.
